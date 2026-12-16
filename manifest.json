@@ -1,0 +1,19 @@
+{
+  "name": "Свежесть — Контроль сроков годности",
+  "short_name": "Свежесть",
+  "description": "Приложение для отслеживания сроков годности продуктов с ручным вводом и сканированием через камеру",
+  "start_url": "/site_freshness/",
+  "scope": "/site_freshness/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081840.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
